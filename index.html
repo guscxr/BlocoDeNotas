@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloco de Anotações</title>
+  <link rel="stylesheet" href="css.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <img src="https://www.sp.senai.br/images/senai.svg" alt="Logo do SENAI" class="logo">
+      <h1>Bloco de Anotações</h1>
+    </header>
+
+    <section class="conteudo">
+      <p>Suas anotações são salvas automaticamente.  
+        <strong>Anotação Permanente</strong> fica salva mesmo após fechar o navegador.  
+        <strong>Rascunho</strong> é apagado ao fechar a aba.
+      </p>
+
+      <!-- ANOTAÇÃO PERMANENTE -->
+      <div class="grupo-formulario">
+        <label for="anotacaoPermanente">Anotação Permanente</label>
+        <textarea id="anotacaoPermanente" rows="6" placeholder="Escreva aqui..."></textarea>
+        <p id="contadorPermanente">0 caracteres</p> <!-- contador -->
+        <button id="apagarPermanente">🗑 Apagar Permanente</button>
+        <button id="exportarTxt">📂 Exportar Anotação Permanente (.txt)</button>
+      </div>
+
+      <!-- RASCUNHO -->
+      <div class="grupo-formulario">
+        <label for="anotacaoRascunho">Rascunho</label>
+        <textarea id="anotacaoRascunho" rows="6" placeholder="Escreva aqui..."></textarea>
+        <button id="apagarRascunho">🗑 Apagar Rascunho</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

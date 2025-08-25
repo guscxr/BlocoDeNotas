@@ -1,0 +1,167 @@
+/* ===== RESET BÁSICO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    background: #f5f6fa;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  /* ===== CONTAINER PRINCIPAL ===== */
+  .container {
+    background: #fff;
+    max-width: 900px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+  }
+  
+  .container:hover {
+    transform: translateY(-3px);
+  }
+  
+  /* ===== CABEÇALHO ===== */
+  header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eaeaea;
+    padding-bottom: 15px;
+  }
+  
+  header .logo {
+    height: 60px;
+  }
+  
+  header h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #1a73e8;
+  }
+  
+  /* ===== SEÇÃO CONTEÚDO ===== */
+  .conteudo p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  .conteudo strong {
+    color: #1a73e8;
+  }
+  
+  /* ===== GRUPO FORMULÁRIO ===== */
+  .grupo-formulario {
+    background: #f9fafc;
+    border: 1px solid #e1e5eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+  }
+  
+  .grupo-formulario:hover {
+    border-color: #1a73e8;
+    box-shadow: 0 4px 12px rgba(26, 115, 232, 0.08);
+  }
+  
+  .grupo-formulario label {
+    font-size: 1rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+    color: #222;
+  }
+  
+  /* ===== TEXTAREAS ===== */
+  textarea {
+    width: 100%;
+    resize: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+    background: #fff;
+    color: #333;
+  }
+  
+  textarea:focus {
+    border-color: #1a73e8;
+    box-shadow: 0 0 6px rgba(26, 115, 232, 0.3);
+  }
+  
+  /* ===== CONTADOR ===== */
+  #contadorPermanente {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: #666;
+    text-align: right;
+  }
+  
+  /* ===== BOTÕES ===== */
+  button {
+    margin-top: 12px;
+    margin-right: 10px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  #apagarPermanente,
+  #apagarRascunho {
+    background: #e74c3c;
+    color: #fff;
+  }
+  
+  #apagarPermanente:hover,
+  #apagarRascunho:hover {
+    background: #c0392b;
+  }
+  
+  #exportarTxt {
+    background: #1a73e8;
+    color: #fff;
+  }
+  
+  #exportarTxt:hover {
+    background: #155ab6;
+  }
+  
+  /* ===== RESPONSIVIDADE ===== */
+  @media (max-width: 600px) {
+    header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    header .logo {
+      height: 50px;
+    }
+  
+    header h1 {
+      font-size: 1.4rem;
+    }
+  
+    button {
+      width: 100%;
+      margin: 8px 0 0 0;
+    }
+  }
+  
